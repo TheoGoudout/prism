@@ -257,7 +257,7 @@ services:
         - CMD-SHELL
         - pg_isready -U ${SERVICE_USER_POSTGRES:-} -d ${POSTGRES_DB:-app}
       timeout: 10s
-    image: postgres:18
+    image: postgres:19
     mem_limit: 1g
     mem_reservation: 256m
     restart: always
